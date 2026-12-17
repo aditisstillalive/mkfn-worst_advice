@@ -13,7 +13,8 @@ CAP = 140
 
 # Eight drafts, each a different angle. (angle, line)
 CANDIDATES = [
-    ("dialogue reversal", "Dad: 'Worst they can say is no.' Six years in, I asked for a raise. My boss: 'Sorry, who are you?'"),
+    # Pass 2: "My boss" -> "Boss" puts it inside the 55-95 byte band; the third beat still turns the tables.
+    ("dialogue reversal", "Dad: 'Worst they can say is no.' Six years in, I asked for a raise. Boss: 'Sorry, who are you?'"),
     ("permanent artefact", "My barber said 'trust me, bangs.' I renewed my passport the next morning. It expires in 2034."),
     ("numbers of loss", "My brother-in-law said 'always buy the dip.' I bought it at $41, $22, $9 and $0.03."),
     ("obedient for miles", "My mechanic said 'just turn the radio up.' I did, for 300 miles, until the engine sang along."),
